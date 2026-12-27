@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-20 03:55 UTC",
+  "trained_at": "2026-12-27 04:41 UTC",
   "btc": {
     "train_samples": 466,
     "test_samples": 201,
@@ -11,10 +11,10 @@
     "published": false,
     "retired_reason": "no model beats the base-rate baseline",
     "last_challenger": {
-      "oos_acc": 51.13,
-      "oos_logloss": 0.6994,
+      "oos_acc": 51.0,
+      "oos_logloss": 0.7002,
       "baseline_logloss": 0.6949,
-      "edge": -0.75,
+      "edge": -0.89,
       "beats_baseline": false,
       "train_samples": 14903
     }
@@ -32,10 +32,10 @@
     "published": false,
     "retired_reason": "no model beats the base-rate baseline",
     "last_challenger": {
-      "oos_acc": 50.85,
-      "oos_logloss": 0.7025,
+      "oos_acc": 50.87,
+      "oos_logloss": 0.7032,
       "baseline_logloss": 0.6947,
-      "edge": -1.17,
+      "edge": -1.16,
       "beats_baseline": false,
       "train_samples": 14903
     }
@@ -44,25 +44,6 @@
   "eth_samples": null,
   "trainer_version": 2,
   "history": [
-    {
-      "at": "2026-07-12 06:29 UTC",
-      "btc": {
-        "oos_acc": 48.87,
-        "oos_logloss": 0.7199,
-        "baseline_logloss": 0.696,
-        "edge": -3.28,
-        "beats_baseline": false,
-        "train_samples": 1651
-      },
-      "eth": {
-        "oos_acc": 50.62,
-        "oos_logloss": 0.7502,
-        "baseline_logloss": 0.6961,
-        "edge": -2.47,
-        "beats_baseline": false,
-        "train_samples": 1651
-      }
-    },
     {
       "at": "2026-07-19 02:47 UTC",
       "btc": {
@@ -496,6 +477,25 @@
         "oos_logloss": 0.7025,
         "baseline_logloss": 0.6947,
         "edge": -1.17,
+        "beats_baseline": false,
+        "train_samples": 14903
+      }
+    },
+    {
+      "at": "2026-12-27 04:41 UTC",
+      "btc": {
+        "oos_acc": 51.0,
+        "oos_logloss": 0.7002,
+        "baseline_logloss": 0.6949,
+        "edge": -0.89,
+        "beats_baseline": false,
+        "train_samples": 14903
+      },
+      "eth": {
+        "oos_acc": 50.87,
+        "oos_logloss": 0.7032,
+        "baseline_logloss": 0.6947,
+        "edge": -1.16,
         "beats_baseline": false,
         "train_samples": 14903
       }
